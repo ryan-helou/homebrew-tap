@@ -7,13 +7,19 @@ cask "music-notch" do
   desc "Dynamic Island for the Mac notch with album art and music controls"
   homepage "https://github.com/ryan-helou/MusicNotch"
 
+  # The app updates itself (Sparkle), so `brew upgrade` leaves it alone unless you pass --greedy.
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Music Notch.app"
 
   uninstall quit: "com.ryanhelou.MusicNotch"
 
-  zap trash: "~/Library/Preferences/com.ryanhelou.MusicNotch.plist"
+  zap trash: [
+    "~/Library/Caches/com.ryanhelou.MusicNotch",
+    "~/Library/HTTPStorages/com.ryanhelou.MusicNotch",
+    "~/Library/Preferences/com.ryanhelou.MusicNotch.plist",
+  ]
 
   caveats <<~EOS
     Music Notch is not notarized by Apple. The first time you open it,
