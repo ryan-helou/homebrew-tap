@@ -1,6 +1,6 @@
 cask "music-notch" do
-  version "0.7.0"
-  sha256 "a5425f50d9be7001a46b05e1ef25c2cf29f04de5c7e1e530e070e33a2b8388ef"
+  version "0.8.0"
+  sha256 "a55e36f58706ce9309aea9d7837261b1aaa3f4c5bff08c9d248e14c6e9ec7bd7"
 
   url "https://github.com/ryan-helou/MusicNotch/releases/download/v#{version}/MusicNotch-#{version}.zip"
   name "Music Notch"
