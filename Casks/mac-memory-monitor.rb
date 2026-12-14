@@ -1,6 +1,6 @@
 cask "mac-memory-monitor" do
-  version "1.6.0"
-  sha256 "e1cbbe6ff6cfdfd13d04fe37db0ee82e215f0fd25ff40235707b8b289b44b056"
+  version "1.6.1"
+  sha256 "8fd2161c601e4a8115b809ae908c3cb0ffa76464510785cd255b93a2e6e084fa"
 
   url "https://github.com/ryan-helou/MacMemoryMonitor/releases/download/v#{version}/MacMemoryMonitor-#{version}.zip"
   name "Mac Memory Monitor"
